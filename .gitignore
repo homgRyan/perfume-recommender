@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.zip
+.venv/
+venv/
+.DS_Store
+
+# 排除僅用於資料前處理的原始大型 CSV，保留部署所需的 fra_processed.csv
+archive/fra_cleaned.csv
+archive/fra_perfumes.csv
